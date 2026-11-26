@@ -1,0 +1,40 @@
+:root {
+  scroll-padding-top: 85px;
+}
+
+.site-shell {
+  overflow: clip;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  margin-bottom: -76px;
+  background: rgba(243, 239, 232, .92);
+  backdrop-filter: blur(14px);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #87394a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .topbar { height: 64px; margin-bottom: -64px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto !important; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
